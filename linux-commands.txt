@@ -1,1 +1,2 @@
 Linux is the foundation of DevOps
+Git is important for DevOps
